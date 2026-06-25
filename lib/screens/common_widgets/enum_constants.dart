@@ -1,0 +1,43 @@
+enum MenuItem {
+  masterData,
+  masterDataCustomer,
+  masterDataClient,
+  masterSalesOrder,
+  masterScope,
+  masterLocation,
+  masterCategory,
+  masterAccreditation,
+  masterTools,
+  masterLeaveCalender,
+  masterLeaveRecords,
+  masterToolSeries,
+  masterManPower,
+  planner,
+  jobList,
+  checkList,
+  timeSheet,
+  logout,
+}
+enum MasterDataSubScreen {
+  none,
+  sub1,
+  sub2,
+  sub3,
+}
+enum ControllerTypes {
+  normal,
+  gstOnly,
+  mobileNO,
+  aadhaar,
+  numberOnly,
+  realNumber,
+  percentage,
+  email,
+  pinCode,
+  accountNumber,
+  ifsc,
+  pan,
+  age,
+  address,
+  tamil
+}
